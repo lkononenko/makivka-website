@@ -9,13 +9,20 @@ import { PastConcerts } from './partials/PastConcerts/PastConcerts'
 
 const upcomingConcerts = [
   {
-    date: '5',
+    date: '18',
     month: 'December',
-    title: 'Oekraïense Kerst',
-    location: 'Keizersgrachtkerk, Amsterdam',
-    time: '15:30 - 18:00',
-    desc: 'Concert: 16:00 - 17:00',
-    infoLink: 'https://www.eventbrite.nl/e/oekraiense-kerst-tickets-2003495331469'
+    title: 'Opening of "Where We Are Exposed"',
+    location: 'De Balie, Amsterdam',
+    time: '18:00',
+    infoLink: 'https://debalie.nl/programma/where-we-are-exposed-creating-art-in-wartime-18-12-2026'
+  },
+  {
+    date: '9',
+    month: 'January',
+    title: 'Velyka Koliada',
+    location: 'H. Bonifatiuskerk, Rijswijk',
+    time: '15:00',
+    infoLink: 'https://www.instagram.com/p/DgYHGpiADjK/?img_index=1'
   },
 ];
 

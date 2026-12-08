@@ -4,9 +4,18 @@ import { AgendaItem, IAgendaItem } from '@/app/components/AgendaItem/AgendaItem'
 import React, { FC } from 'react';
 
 const pastConcerts = [
+ {
+    date: '5',
+    month: 'December 2026',
+    title: 'Oekraïense Kerst',
+    location: 'Keizersgrachtkerk, Amsterdam',
+    time: '15:30 - 18:00',
+    desc: 'Concert: 16:00 - 17:00',
+    infoLink: 'https://www.eventbrite.nl/e/oekraiense-kerst-tickets-2003495331469'
+  },
   {
     date: '6',
-    month: 'June',
+    month: 'June 2026',
     title: 'Rusali',
     location: 'Tolhuistuin - Tuinhuis (Tolhuisweg 3), Amsterdam',
     time: '18:00 - 21:00',
@@ -14,14 +23,14 @@ const pastConcerts = [
   },
   {
     date: '6',
-    month: 'April',
+    month: 'April 2026',
     title: 'Ukrainian spring with Makivka',
     location: 'Keizersgrachtkerk, Amsterdam',
     time: '15:00 - 16:00'
   },
   {
     date: '6',
-    month: 'December',
+    month: 'December 2025',
     title: 'Ukrainian Christmas with Makivka',
     location: 'Keizersgrachtkerk, Amsterdam',
     time: '15:00 - 16:00',
